@@ -3,3 +3,9 @@
 * {
 	font-family: Arial;
 }
+
+body {
+	margin: 10rem;
+	color:rgb(0, 0, 0);
+	font-size: 3rem;
+}

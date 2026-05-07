@@ -1,15 +1,56 @@
 <!doctype html>
 <html lang="en">
 <head>
+	<style>
+
+		.column-left{ 
+			float: left; 
+			width: 33.333%; 
+			text-align:left;
+			padding-top:10%;
+		}
+
+		.column-right{ 
+			float: right; 
+			width: 33.333%; 
+			text-align:right;
+			padding-top:10%;
+		}
+
+		.column-center{ 
+			display: inline-block; 
+			width: 33.333%; 
+			text-align:center;
+			padding-top:10%;
+		}
+
+	</style>
 	<meta charset="utf-8">
-	<title>Coin Clicker</title>
+	<title>Make Money</title>
 	<link rel="stylesheet" href="./assets/css/styles.css">
 </head>
+
 <body>
+
+	<div class="column-left" > 
+		<div id="coinDisplay"style="padding-bottom: 1rem;">You have made 0 dollars.</div>
+		<div id="timeDisplay" style="padding-bottom: 1rem;">This site has been open for 0 hours, 0 minutes, and 0 seconds.</div>
+	</div>
 	
-	<button type="button" id="coinButton">Click me!</button>
-	<div id="coinDisplay">You have 0 dollars.</div>
+	<div class="column-center"> 
+		<button type="button" id="coinButton"><img src="assets/img/dollar.jpg" width="100%"></button> 
+		<div style="text-align: center;"><b>Click me!</b></div>
+	</div>
+	
+	<div class="column-right">
+		<div style="padding-bottom: 1rem;"> <b>Meanwhile...</b></div> 
+		<div id="elonMoney" style="padding-bottom: 1rem;">Elon Musk has made 0 dollars.</div>
+		<div id="baristaMoney" style="padding-bottom: 1rem;">A barista has made 0 dollars.</div>
+		<div id="teacherMoney" style="padding-bottom: 1rem;">A teacher has made 0 dollars.</div>
+	</div>
 
 	<script src="/assets/js/main.js"></script>
+
+	
 </body>
 </html>
